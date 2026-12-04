@@ -1,7 +1,8 @@
 👋 Hi, I’m @IsmarWolf <br>
 💻 Graduating in Computer Engineering<br>
+🐧 Open source Lover<br>
 🕸 Full-Stack Web Developer  <br>
-👀 Learning about AI <br>
+👀 AI curious <br>
 📍 Living in Brazil<br>
 📫 Contact me - ismarwolfoficial@gmail.com<br>
 :pager:Currently working with SAP, RAP, CAP and Fiori!<br>
